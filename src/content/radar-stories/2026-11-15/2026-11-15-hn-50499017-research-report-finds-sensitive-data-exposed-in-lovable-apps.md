@@ -8,27 +8,27 @@ source: hn
 section: security
 tags:
   - lovable
-  - data-exposure
-  - access-control
   - supabase
+  - access-control
+  - data-exposure
+  - common-crawl
   - ai-coding-platform
-  - privacy-risk
-title: Research report finds sensitive data exposed in Lovable apps
+title: Investigation finds sensitive data exposed across Lovable applications
 url: https://www.crissyfield.de/research/lovable-en
-why_read: The findings highlight access-control review requirements for AI-built applications handling confidential data and the limits of automated checks.
+why_read: Engineers can use the study’s access-control findings and sampling caveats to prioritize security reviews before deploying sensitive application data.
 status: released
 source_published_at: 2026-11-14T17:43:10.000Z
 hn_id: "50499017"
 comments: https://news.ycombinator.com/item?id=50499017
-interest_score: 9
+interest_score: 8
 utility_score: 8
 novelty_score: 7
-depth_score: 7
+depth_score: 8
 impact_score: 8
 ---
 
-A Crissy Field research report analyzed 159,041 Lovable projects and found numerous cases where sensitive application data was accessible without login. The report describes exposed profiles, messages, sales records, identity-document details, contracts, invoices, and internal communications.
+A Crissy Field investigation analyzed 159,041 Lovable projects from December 2025 to September 2026 and reported widespread exposure of sensitive data in applications using Supabase.
 
-The investigation focused on Supabase integrations. Of 24,664 sites that sent Supabase records during initial loading, read-only follow-up requests found email addresses in 10,560 tables across 7,403 sites.
+Of 24,664 sites that sent Supabase records without login, additional read-only requests found email-containing records in 7,403 sites. Reported examples included more than 200,000 chat messages, passport details, profiles, contracts, invoices, and internal communications.
 
-The report says the 30% figure is not a confirmed leak rate and that its Common Crawl sample is not representative. It recommends expert access-control reviews before confidential data is used.
+The report says the sample is not representative and that its 30% figure is not a confirmed leak rate. It recommends expert review of access permissions, interfaces, and account separation before applications handle confidential data.
